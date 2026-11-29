@@ -24,6 +24,7 @@ Requires Windows 10 or 11 (64-bit).
 - **Site information panel**: certificate details, cookies, ad blocking and permissions per site.
 - **Home page**: shortcuts to your favourite sites, editable Quick Access folders, a file explorer, and apps: Windows programs and web apps running on your PC (`http://localhost:…`), which OmniBrowse can start for you. Pick a wallpaper and an accent colour to make it yours.
 - **Search settings**: choose the search engine, hide AI answers (Google, DuckDuckGo, Brave) and set SafeSearch, right from the home page.
+- **Secure DNS**: look up sites through Cloudflare, Quad9 or Google over an encrypted connection instead of your internet provider, so its DNS blocks no longer apply.
 - **Fast by design**: links start loading when you hover them; tabs you are not using are paused and unloaded to save memory.
 - Private tabs, history, a download manager, extensions from the Chrome Web Store / Edge Add-ons, and it can be your default browser.
 
