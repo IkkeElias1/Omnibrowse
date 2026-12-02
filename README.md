@@ -8,7 +8,7 @@ Fjord Sable was called OmniBrowse until version 0.4.0. If you have OmniBrowse in
 
 ## Download
 
-Get the latest version from **[Releases](https://github.com/IkkeElias1/Omnibrowse/releases)**:
+Get the latest version from **[Releases](https://github.com/IkkeElias1/FjordSable/releases)**:
 
 - **`FjordSable_x.y.z_x64-setup.exe`**: installer (recommended). Keeps itself up to date and installs WebView2 if it is missing.
 - **`FjordSable-x.y.z-portable.exe`**: a single file you can run from anywhere. Needs the WebView2 runtime, which Windows 10 and 11 already include.
@@ -29,13 +29,14 @@ Each of these can be turned off in Settings if a site stops working.
 ## Speed
 
 - **Efficiency mode**: background tabs run in Windows efficiency mode and use less CPU and power; the tab you're looking at always runs at full speed.
+- **Pinned and awake**: keep a pinned tab (music, chat, mail) running at full speed in the background, never paused or unloaded.
 - **Preloading**: links start loading when you hover them, or, with "Connect only", the browser just connects ahead of time.
 - **Hot tabs and limits**: see what every tab uses (memory, CPU), unload or close the busy ones, and cap memory, CPU and download speed.
 - Hidden tabs pause and unload themselves to save memory; autoplaying video can be blocked.
 
 ## Features
 
-- **Tabs your way**: smooth drag and drop, tab groups with names and colours, pinned tabs, and a speaker on tabs playing sound (click to mute).
+- **Tabs your way**: smooth drag and drop, tab groups with names and colours, pinned tabs (optionally kept awake), and a speaker on tabs playing sound (click to mute).
 - **Windows, split view and sessions**: drag a tab out into its own window or onto another window, show two to four tabs side by side, and pick up where you left off: windows, tabs, groups and pinned tabs come back on the next start.
 - **Screenshots, reader view and pop-out video**: capture an area, the visible part or the whole page; read articles without clutter; float any video in a small window that stays on top.
 - **Sign-in popups** ("Sign in with Google" and similar) open in a small window and close by themselves when you're done.
@@ -45,7 +46,8 @@ Each of these can be turned off in Settings if a site stops working.
 - **Site information panel**: certificate details, cookies, ad blocking and permissions per site.
 - **Home page**: shortcuts, Quick Access folders, a file explorer, and apps (Windows programs and web apps running on your PC). Pick a wallpaper and an accent colour.
 - **Search settings**: choose the search engine, hide AI answers (Google, DuckDuckGo, Brave) and set SafeSearch, right from the home page.
-- Private tabs, history, a download manager, extensions from the Chrome Web Store / Edge Add-ons, and it can be your default browser.
+- **Extensions** from the Chrome Web Store and Edge Add-ons, with a button for each on the toolbar that opens its menu. Pin the ones you use; the rest are a click away under the puzzle piece.
+- Private tabs, history, a download manager, and it can be your default browser.
 
 ## Shortcuts
 
@@ -66,4 +68,4 @@ Type `about:` in the address bar to see every built-in page.
 
 ## Your data
 
-Everything stays on your PC: in `%LocalAppData%\com.fjordsable.browser`, or in `%LocalAppData%\OmniBrowse` if you used OmniBrowse before (the program itself is in `%LocalAppData%\Fjord Sable`). Screenshots you save go to Pictures › Fjord Sable. Fjord Sable has no account and sends no telemetry. Apart from the pages you open (and links it preloads while you hover them, which you can turn off in Settings › Performance), it only downloads the ad-blocking filter lists and checks GitHub for updates.
+Everything stays on your PC, in `%LocalAppData%\FjordSable` (the program itself is in `%LocalAppData%\Fjord Sable`). Data from OmniBrowse or Fjord Sable 0.4.0 is moved there on the first start. Screenshots you save go to Pictures › Fjord Sable. Fjord Sable has no account and sends no telemetry. Apart from the pages you open (and links it preloads while you hover them, which you can turn off in Settings › Performance), it only downloads the ad-blocking filter lists and checks GitHub for updates.
