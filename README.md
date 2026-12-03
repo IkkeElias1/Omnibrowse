@@ -47,6 +47,7 @@ Each of these can be turned off in Settings if a site stops working.
 - **Home page**: shortcuts, Quick Access folders, a file explorer, and apps (Windows programs and web apps running on your PC). Pick a wallpaper and an accent colour.
 - **Search settings**: choose the search engine, hide AI answers (Google, DuckDuckGo, Brave) and set SafeSearch, right from the home page.
 - **Extensions** from the Chrome Web Store and Edge Add-ons, with a button for each on the toolbar that opens its menu. Pin the ones you use; the rest are a click away under the puzzle piece.
+- **Quick uploads**: when a site asks for a file, your newest downloads and whatever you've copied show up as thumbnails; click one to upload it.
 - Private tabs, history, a download manager, and it can be your default browser.
 
 ## Shortcuts
